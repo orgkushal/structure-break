@@ -1,0 +1,26 @@
+# Competition data (pulled via crunch-cli — never commit)
+data/
+*.parquet
+
+# Trained models / crunch outputs
+resources/
+*.joblib
+model.joblib
+prediction.parquet
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Tooling / OS
+.mypy_cache/
+.ruff_cache/
+.DS_Store
